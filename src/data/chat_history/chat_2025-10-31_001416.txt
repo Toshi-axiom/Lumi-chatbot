@@ -1,0 +1,12 @@
+[00:14:33] You: hi
+[00:14:33] Lumi: Hey there ✨ I’m Lumi — your AI companion!
+[00:14:41] You: how are you today
+[00:14:41] Lumi: I’m glowing bright today 💡, thanks for asking!
+[00:14:51] You: may i ask you something
+[00:14:51] Lumi: Interesting... go on!
+[00:14:58] You: what is the capital of india
+[00:14:58] Lumi: The capital of India is New Delhi 🇮🇳.
+[00:15:08] You: what is the capital of france
+[00:15:08] Lumi: Paris 🇫🇷 is the capital of France.
+[00:15:16] You: indian currency ?
+[00:15:16] Lumi: I’m listening 🪶

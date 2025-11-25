@@ -1,0 +1,17 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "type": "java",
+            "mainClass": "NeonChatbotApp",
+            "args": [],
+            "vmArgs": [
+                "--module-path",
+                "${workspaceFolder}/lib",
+                "--add-modules",
+                "javafx.controls,javafx.fxml"
+            ],
+            "problemMatcher": []
+        }
+    ]
+}

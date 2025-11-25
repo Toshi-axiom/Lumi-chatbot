@@ -1,0 +1,10 @@
+[00:08:50] You: hi
+[00:08:50] Lumi: Hey there ✨ I’m Lumi — your personal AI assistant!
+[00:08:56] You: how are you
+[00:08:56] Lumi: I’m glowing bright today 💡, thanks for asking!
+[00:09:05] You: i live in india
+[00:09:05] Lumi: Haha, you’re funny 😄
+[00:09:11] You: what's funny in this
+[00:09:11] Lumi: Hey there ✨ I’m Lumi — your personal AI assistant!
+[00:10:15] You: what is the capital of india
+[00:10:15] Lumi: Interesting... go on!

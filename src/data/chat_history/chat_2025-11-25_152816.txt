@@ -1,0 +1,4 @@
+[15:28:20] You: hello
+[15:28:22] Lumi: Hey there ✨ I’m Lumi — your AI companion!
+[15:28:26] You: 1+1
+[15:28:27] Lumi: Tell me more 👀

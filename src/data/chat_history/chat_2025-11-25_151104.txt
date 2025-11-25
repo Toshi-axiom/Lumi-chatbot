@@ -1,0 +1,10 @@
+[15:11:11] You: hello
+[15:11:12] Lumi: Hey there ✨ I’m Lumi — your AI companion!
+[15:11:27] You: what is the date today
+[15:11:29] Lumi: Today is 2025-11-25
+[15:11:38] You: what is the year
+[15:11:40] Lumi: Tell me more 👀
+[15:11:48] You: how are you
+[15:11:50] Lumi: I’m glowing bright today 💡, thanks for asking!
+[15:12:01] You: what can you do
+[15:12:02] Lumi: Interesting... go on!

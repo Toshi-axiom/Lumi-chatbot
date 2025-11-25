@@ -1,0 +1,12 @@
+[16:05:34] You: hello
+[16:05:35] Lumi: Hello! I'm Lumi 🌙 What can I do for you?
+[16:05:42] You: what is the capital of india
+[16:05:44] Lumi: The capital of India is New Delhi 🇮🇳.
+[16:05:52] You: biggest planet 
+[16:05:53] Lumi: The biggest planet in our solar system is Jupiter.
+[16:05:59] You: 5*5
+[16:06:00] Lumi: The answer is: 25
+[16:06:10] You: how are you doing today
+[16:06:11] Lumi: Feeling good and ready to help! What about you?
+[16:06:17] You: i am fine 
+[16:06:18] Lumi: Tell me a bit more so I can help!

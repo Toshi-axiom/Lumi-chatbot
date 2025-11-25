@@ -1,0 +1,18 @@
+[15:22:44] You: hii
+[15:22:46] Lumi: Tell me more 👀
+[15:22:49] You: hello
+[15:22:50] Lumi: Hey there ✨ I’m Lumi — your AI companion!
+[15:23:04] You: what is the capital of france
+[15:23:06] Lumi: Paris 🇫🇷 is the capital of France.
+[15:23:13] You: what is the capital of india
+[15:23:15] Lumi: The capital of India is New Delhi 🇮🇳.
+[15:23:19] You: 1+1 = ?
+[15:23:21] Lumi: Haha, you’re funny 😄
+[15:23:26] You: what is 1+1
+[15:23:27] Lumi: I’m listening 🪶
+[15:23:32] You: its's 2
+[15:23:33] Lumi: Interesting... go on!
+[15:27:52] You: hello
+[15:27:53] Lumi: Hey there ✨ I’m Lumi — your AI companion!
+[15:27:58] You: 1+1
+[15:27:59] Lumi: Interesting... go on!
